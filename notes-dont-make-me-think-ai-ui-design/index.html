@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noodp" />
+        <title>[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面 - 不沾醬</title><meta name="Description" content="Hugo theme - LoveIt"><meta property="og:title" content="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面" />
+<meta property="og:description" content="根據《Don&rsquo;t Make Me Think（點石成金：訪客至上的網頁設計秘笈）》的核心 UX 原則，請 AI 設計前端介面時，提示詞的核心精神應圍繞在 降低使用者的認知負載 、 極簡化 以及 直覺化設計 上。" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" /><meta property="og:image" content="https://nostanduptalk.github.io/logo.png"/><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-24T20:58:38+08:00" />
+<meta property="article:modified_time" content="2027-01-17T20:58:38+08:00" /><meta property="og:site_name" content="不沾醬" />
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:image" content="https://nostanduptalk.github.io/logo.png"/>
+
+<meta name="twitter:title" content="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面"/>
+<meta name="twitter:description" content="根據《Don&rsquo;t Make Me Think（點石成金：訪客至上的網頁設計秘笈）》的核心 UX 原則，請 AI 設計前端介面時，提示詞的核心精神應圍繞在 降低使用者的認知負載 、 極簡化 以及 直覺化設計 上。"/>
+<meta name="application-name" content="不沾醬">
+<meta name="apple-mobile-web-app-title" content="不沾醬"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" /><link rel="prev" href="https://nostanduptalk.github.io/notes-python-machine-learning-3rd-edition/" /><link rel="next" href="https://nostanduptalk.github.io/notes-visible-efficient-thinking-report-order/" /><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.1.1/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.1.1/css/all.min.css"></noscript><link rel="preload" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css"></noscript><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "[筆記] 《Don't Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面",
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https:\/\/nostanduptalk.github.io\/notes-dont-make-me-think-ai-ui-design\/"
+        },"image": [{
+                            "@type": "ImageObject",
+                            "url": "https:\/\/nostanduptalk.github.io\/images\/Apple-Devices-Preview.png",
+                            "width":  3200 ,
+                            "height":  2048 
+                        }],"genre": "posts","keywords": "UX設計","wordcount":  1331 ,
+        "url": "https:\/\/nostanduptalk.github.io\/notes-dont-make-me-think-ai-ui-design\/","datePublished": "2026-12-24T20:58:38+08:00","dateModified": "2027-01-17T20:58:38+08:00","publisher": {
+            "@type": "Organization",
+            "name": "xxxx","logo": {
+                    "@type": "ImageObject",
+                    "url": "https:\/\/nostanduptalk.github.io\/images\/avatar.png",
+                    "width":  1500 ,
+                    "height":  1500 
+                }},"author": {
+                "@type": "Person",
+                "name": "NoStandUpTalk"
+            },"description": ""
+    }
+    </script></head>
+    <body data-header-desktop="fixed" data-header-mobile="auto"><script type="text/javascript">(window.localStorage && localStorage.getItem('theme') ? localStorage.getItem('theme') === 'dark' : ('light' === 'auto' ? window.matchMedia('(prefers-color-scheme: dark)').matches : 'light' === 'dark')) && document.body.setAttribute('theme', 'dark');</script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="不沾醬">不沾醬</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/"> Posts </a><a class="menu-item" href="/tags/"> Tags </a><a class="menu-item" href="/categories/"> Categories </a><span class="menu-item delimiter"></span><span class="menu-item search" id="search-desktop">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-desktop">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="Search">
+                            <i class="fas fa-search fa-fw" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="Clear">
+                            <i class="fas fa-times-circle fa-fw" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-desktop">
+                            <i class="fas fa-spinner fa-fw fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </span><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                    <i class="fas fa-adjust fa-fw" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="不沾醬">不沾醬</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile"><div class="search-wrapper">
+                    <div class="search mobile" id="search-mobile">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-mobile">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="Search">
+                            <i class="fas fa-search fa-fw" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="Clear">
+                            <i class="fas fa-times-circle fa-fw" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-mobile">
+                            <i class="fas fa-spinner fa-fw fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
+                        Cancel
+                    </a>
+                </div><a class="menu-item" href="/posts/" title="">Posts</a><a class="menu-item" href="/tags/" title="">Tags</a><a class="menu-item" href="/categories/" title="">Categories</a><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                <i class="fas fa-adjust fa-fw" aria-hidden="true"></i>
+            </a></div>
+    </div>
+</header><div class="search-dropdown desktop">
+        <div id="search-dropdown-desktop"></div>
+    </div>
+    <div class="search-dropdown mobile">
+        <div id="search-dropdown-mobile"></div>
+    </div><main class="main">
+                <div class="container"><div class="toc" id="toc-auto">
+            <h2 class="toc-title">Contents</h2>
+            <div class="toc-content" id="toc-content-auto"></div>
+        </div><article class="page single"><h1 class="single-title animate__animated animate__flipInX">[筆記] 《Don't Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面</h1><div class="post-meta">
+            <div class="post-meta-line"><span class="post-author"><a href="https://nostanduptalk.github.io/" title="Author" target="_blank" rel="noopener noreffer author" class="author"><i class="fas fa-user-circle fa-fw" aria-hidden="true"></i>NoStandUpTalk</a></span>&nbsp;<span class="post-category">included in <a href="/categories/%E7%AD%86%E8%A8%98/"><i class="far fa-folder fa-fw" aria-hidden="true"></i>筆記</a></span></div>
+            <div class="post-meta-line"><i class="far fa-calendar-alt fa-fw" aria-hidden="true"></i>&nbsp;<time datetime="2026-12-24">2026-12-24</time>&nbsp;<i class="fas fa-pencil-alt fa-fw" aria-hidden="true"></i>&nbsp;1331 words&nbsp;
+                <i class="far fa-clock fa-fw" aria-hidden="true"></i>&nbsp;3 minutes&nbsp;</div>
+        </div><div class="details toc" id="toc-static"  data-kept="">
+                <div class="details-summary toc-title">
+                    <span>Contents</span>
+                    <span><i class="details-icon fas fa-angle-right" aria-hidden="true"></i></span>
+                </div>
+                <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#ai-前端設計萬能提示詞範本">AI 前端設計萬能提示詞範本</a></li>
+    <li><a href="#提示詞背後的-5-大關鍵-ux-法則">提示詞背後的 5 大關鍵 UX 法則</a></li>
+    <li><a href="#我的連結">我的連結</a></li>
+  </ul>
+</nav></div>
+            </div><div class="content" id="content"><p>根據《Don&rsquo;t Make Me Think（點石成金：訪客至上的網頁設計秘笈）》的核心 UX 原則，請 AI 設計前端介面時，提示詞的核心精神應圍繞在 <strong>降低使用者的認知負載</strong> 、 <strong>極簡化</strong> 以及 <strong>直覺化設計</strong> 上。</p>
+<p>人們在瀏覽網頁時通常不是「仔細閱讀」，而是快速「掃視（Scan）」，且習慣採取「滿意即可（Satisfice）」的策略。因此，與其讓 AI 自由發揮花俏的視覺效果，不如直接將經典的可用性原則寫進提示詞（Prompt）中。</p>
+<hr>
+<h2 id="ai-前端設計萬能提示詞範本">AI 前端設計萬能提示詞範本</h2>
+<p>你可以直接複製以下範本，並替換 <code>[請填入：...]</code> 的內容來使用：</p>
+<blockquote>
+<p>「請幫我設計一個 <code>[請填入：網站/頁面類型，例如：電子商務產品頁 / SaaS Dashboard / 落地頁]</code> 的前端介面，請嚴格遵循《Don&rsquo;t Make Me Think》的可用性（Usability）設計原則：</p>
+<ol>
+<li><strong>核心原則（別讓我思考）</strong> ：
+<ul>
+<li>頁面必須達到 <strong>不言而喻（Self-evident）</strong> ，若無法做到，至少要能 <strong>自我解釋（Self-explanatory）</strong> 。</li>
+<li>使用者一眼看去就能明白這是什麼頁面、能做什麼、該點哪裡，無需猜測。</li>
+</ul>
+</li>
+<li><strong>為『掃視』設計（視覺層級與分區）</strong> ：
+<ul>
+<li>建立極為清晰的 <strong>視覺層級（Visual Hierarchy）</strong> ：最重要元素（如 CTA 按鈕、主標題）必須最突出（透過較大字型、粗體、留白或高對比色彩）。</li>
+<li>把頁面劃分為 <strong>區域明確的分區</strong> ，將邏輯相關的內容群組化。</li>
+<li>明確標示所有 <strong>可點擊區域</strong> （按鈕與連結樣式必須直覺顯眼，帶有 Hover 反饋）。</li>
+</ul>
+</li>
+<li><strong>遵循主流網頁習慣用法（不要重新發明輪子）</strong> ：
+<ul>
+<li>使用使用者已熟悉的 UI 組件標準（例如：頂部固定導覽列、購物車圖示、搜尋列、標準標籤頁 Tab）。</li>
+<li>避免過多花俏的視覺干擾與背景噪聲。</li>
+</ul>
+</li>
+<li><strong>極簡文案（砍掉多餘文字）</strong> ：
+<ul>
+<li>精簡介面文字，刪除所有無意義的歡迎詞（Happy talk）與冗長說明，直接提供精準明瞭的提示語（Microcopy）。</li>
+</ul>
+</li>
+<li><strong>完整的導覽與路標系統</strong> ：
+<ul>
+<li>包含持久導覽（Persistent Navigation）：Logo（點擊可回首頁）、主要欄目、搜尋框。</li>
+<li>提供清晰的頁面名稱與 <strong>『你在這裡（You are here）』</strong> 的位置指示器（如高亮當前頁籤、麵包屑導覽）。</li>
+<li>頁面頂部 / 首頁必須能讓初次造訪者秒懂：『這是什麼網站？我在這裡能做什麼？』」</li>
+</ul>
+</li>
+</ol>
+</blockquote>
+<hr>
+<h2 id="提示詞背後的-5-大關鍵-ux-法則">提示詞背後的 5 大關鍵 UX 法則</h2>
+<ol>
+<li>
+<p><strong>「別讓我思考！」（Don&rsquo;t Make Me Think）</strong></p>
+<ul>
+<li>網頁設計的終極法則。介面上不要出現讓使用者疑惑的專有名詞、曖昧不清的按鈕，或是模糊的連結名稱。</li>
+<li>在提示詞中強調 <strong>不言而喻</strong> ，AI 就會減少晦澀的圖示或複雜的互動。</li>
+</ul>
+<img src="serdes-ux-principle-1.jpg" alt="把《別讓我思考》的五項可用性原則用在 SerDes 實驗分析網站：原則 1 一眼知道這頁能做什麼" style="width: 99%;" />
+</li>
+<li>
+<p><strong>為掃視而設計（Design for Scanning）</strong></p>
+<ul>
+<li>使用者不會像讀書一樣逐字看網頁。</li>
+<li>讓 AI 設計時利用 <strong>字體大小、對比度、區塊邊界與留白</strong> 來明確劃分視覺層級，幫助使用者快速找到目標。</li>
+</ul>
+</li>
+<li>
+<p><strong>利用習慣用法（Leverage Conventions）</strong></p>
+<ul>
+<li>設計師常想重新發明輪子，但慣用法能讓使用者瞬間上手。</li>
+<li>要求 AI 採用行業標準組件（例如左上角 Logo、右上角搜尋框與帳號入口），可大幅降低使用門檻。</li>
+</ul>
+</li>
+<li>
+<p><strong>大幅精簡文字（Omit Needless Words）</strong></p>
+<ul>
+<li>去除介面上 50% 的文字，能降低視覺噪聲，讓真正重要的內容與功能突出。</li>
+</ul>
+</li>
+<li>
+<p><strong>明確的位置感（Trunk Test 導覽測試）</strong></p>
+<ul>
+<li>好的導覽需要告訴使用者：我在哪裡、網站有什麼、如何搜尋、如何回首頁。</li>
+<li>指示 AI 加入 <strong>「你在這裡」的狀態標記</strong> 與一致的頁面名稱，能帶來安心感。</li>
+</ul>
+</li>
+</ol>
+<img src="serdes-ux-principles-2-to-5.jpg" alt="把《別讓我思考》的五項可用性原則用在 SerDes 實驗分析網站：原則 2 為掃視設計、原則 3 沿用熟悉的網頁慣例、原則 4 刪掉冗字留下有用的提示、原則 5 讓人一眼看出自己在哪裡" style="width: 99%;" />
+<hr>
+<h2 id="我的連結">我的連結</h2>
+<ul>
+<li>Youtube: <a href="https://www.youtube.com/@Daydream-Studio/videos" target="_blank" rel="noopener noreffer">https://www.youtube.com/@Daydream-Studio/videos</a></li>
+<li>Podcast: <a href="https://cl4bfh8ww02uu01zgaj2i3d1u.firstory.cc/episodes" target="_blank" rel="noopener noreffer">https://cl4bfh8ww02uu01zgaj2i3d1u.firstory.cc/episodes</a></li>
+<li>FaceBook: <a href="https://www.facebook.com/profile.php?id=100082389794254" target="_blank" rel="noopener noreffer">https://www.facebook.com/profile.php?id=100082389794254</a></li>
+<li>Blog: <a href="https://nostanduptalk.github.io/" target="_blank" rel="noopener noreffer">https://nostanduptalk.github.io/</a></li>
+</ul></div><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>Updated on 2027-01-17</span>
+            </div></div>
+        <div class="post-info-line">
+            <div class="post-info-md"><span>
+                            <a class="link-to-markdown" href="/notes-dont-make-me-think-ai-ui-design/index.md" target="_blank">Read Markdown</a>
+                        </span></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="Share on Twitter" data-sharer="twitter" data-url="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" data-title="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面" data-hashtags="UX設計"><i class="fab fa-twitter fa-fw" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Facebook" data-sharer="facebook" data-url="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" data-hashtag="UX設計"><i class="fab fa-facebook-square fa-fw" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Hacker News" data-sharer="hackernews" data-url="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" data-title="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面"><i class="fab fa-hacker-news fa-fw" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Line" data-sharer="line" data-url="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" data-title="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@7.0.0/icons/line.svg" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on 微博" data-sharer="weibo" data-url="https://nostanduptalk.github.io/notes-dont-make-me-think-ai-ui-design/" data-title="[筆記] 《Don&#39;t Make Me Think》- 如何用經典 UX 原則引導 AI 設計直覺介面"><i class="fab fa-weibo fa-fw" aria-hidden="true"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags fa-fw" aria-hidden="true"></i>&nbsp;<a href="/tags/ux%E8%A8%AD%E8%A8%88/">UX設計</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">Back</a></span>&nbsp;|&nbsp;<span><a href="/">Home</a></span>
+        </section>
+    </div>
+
+    <div class="post-nav"><a href="/notes-python-machine-learning-3rd-edition/" class="prev" rel="prev" title="[筆記] 機器學習，然後呢？《Python 機器學習》第三版"><i class="fas fa-angle-left fa-fw" aria-hidden="true"></i>[筆記] 機器學習，然後呢？《Python 機器學習》第三版</a>
+            <a href="/notes-visible-efficient-thinking-report-order/" class="next" rel="next" title="[筆記] 《看得見的高效思考》- 思考順序不等於報告順序">[筆記] 《看得見的高效思考》- 思考順序不等於報告順序<i class="fas fa-angle-right fa-fw" aria-hidden="true"></i></a></div>
+</div>
+<div id="comments"></div></article></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.92.2">Hugo</a> | Theme - <a href="https://github.com/dillonzq/LoveIt" target="_blank" rel="noopener noreffer" title="LoveIt 0.2.11"><i class="far fa-kiss-wink-heart fa-fw" aria-hidden="true"></i> LoveIt</a>
+                </div><div class="footer-line" itemscope itemtype="http://schema.org/CreativeWork"><i class="far fa-copyright fa-fw" aria-hidden="true"></i><span itemprop="copyrightYear">2019 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://nostanduptalk.github.io/" target="_blank">NoStandUpTalk</a></span>&nbsp;|&nbsp;<span class="license"><a rel="license external nofollow noopener noreffer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="Back to Top">
+                <i class="fas fa-arrow-up fa-fw" aria-hidden="true"></i>
+            </a><a href="#" id="view-comments" class="fixed-button" title="View Comments">
+                <i class="fas fa-comment fa-fw" aria-hidden="true"></i>
+            </a>
+        </div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/css/lightgallery-bundle.min.css"><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/algoliasearch@4.13.1/dist/algoliasearch-lite.umd.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lazysizes@5.3.1/lazysizes.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/lightgallery.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/plugins/thumbnail/lg-thumbnail.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lightgallery@2.4.0/plugins/zoom/lg-zoom.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script><script type="text/javascript" src="https://cdn.jsdelivr.net/npm/sharer.js@0.5.1/sharer.min.js"></script><script type="text/javascript">window.config={"code":{"copyTitle":"Copy to clipboard","maxShownLines":50},"comment":{},"lightgallery":true,"search":{"algoliaAppID":"WJ6MENK6A5","algoliaIndex":"hugogo","algoliaSearchKey":"86207a6279f0e636e705b321cfc9ee9a","highlightTag":"em","maxResultLength":10,"noResultsFound":"No results found","snippetLength":30,"type":"algolia"}};</script><script type="text/javascript" src="/js/theme.min.js"></script><script type="text/javascript">
+            window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());
+            gtag('config', 'G-Y1T80PB29S', { 'anonymize_ip': true });
+        </script><script type="text/javascript" src="https://www.googletagmanager.com/gtag/js?id=G-Y1T80PB29S" async></script></body>
+</html>

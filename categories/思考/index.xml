@@ -3,7 +3,24 @@
         <title>思考 - Category - 不沾醬</title>
         <link>https://nostanduptalk.github.io/categories/%E6%80%9D%E8%80%83/</link>
         <description>思考 - Category - 不沾醬</description>
-        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 16 Aug 2026 10:55:00 &#43;0800</lastBuildDate><atom:link href="https://nostanduptalk.github.io/categories/%E6%80%9D%E8%80%83/" rel="self" type="application/rss+xml" /><item>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 24 Dec 2026 20:21:26 &#43;0800</lastBuildDate><atom:link href="https://nostanduptalk.github.io/categories/%E6%80%9D%E8%80%83/" rel="self" type="application/rss+xml" /><item>
+    <title>[思考] 無黨籍新人怎麼選？從 2026 地方選舉資料分析</title>
+    <link>https://nostanduptalk.github.io/thinking-2026-local-election-independent-newcomer/</link>
+    <pubDate>Thu, 24 Dec 2026 20:21:26 &#43;0800</pubDate>
+    <author>Author</author>
+    <guid>https://nostanduptalk.github.io/thinking-2026-local-election-independent-newcomer/</guid>
+    <description><![CDATA[<p>新人想在地方選舉中脫穎而出，不能只看政見寫得多漂亮，還必須看自己進入的是什麼樣的選區、面對多少競爭者，以及是否已經累積足夠的地方經驗。</p>]]></description>
+</item>
+<item>
+    <title>[思考] 從一直問 AI，到聽自己的聲音上課：我用 Claude Duet 的兩週</title>
+    <link>https://nostanduptalk.github.io/thinking-claude-duet-two-weeks-learning-videos/</link>
+    <pubDate>Thu, 24 Dec 2026 20:10:00 &#43;0800</pubDate>
+    <author>Author</author>
+    <guid>https://nostanduptalk.github.io/thinking-claude-duet-two-weeks-learning-videos/</guid>
+    <description><![CDATA[<p>以前我學新東西，就是找 AI agent，然後一直問、一直問。</p>
+<p>這兩週，我用 Claude Duet 把想學的東西做成影片，漸漸變成 <strong>雙人對話</strong> ，然後放上 <strong>自己的聲音</strong> 。這真的是一趟奇幻旅程，所以想分享這個主題。</p>]]></description>
+</item>
+<item>
     <title>[思考] 最鬆的喜劇演員</title>
     <link>https://nostanduptalk.github.io/thinking-most-relaxed-comedian/</link>
     <pubDate>Sun, 16 Aug 2026 10:55:00 &#43;0800</pubDate>
@@ -78,22 +95,6 @@
     <author>Author</author>
     <guid>https://nostanduptalk.github.io/thinking-solo-leveling/</guid>
     <description><![CDATA[<p>「本文含有劇情內容，請斟酌閱讀。」</p>]]></description>
-</item>
-<item>
-    <title>[思考] 第一次參加區分所有權人會議與成立社區聯盟的想法</title>
-    <link>https://nostanduptalk.github.io/thinking-first-time-attending-owners-meeting/</link>
-    <pubDate>Sun, 01 Sep 2024 15:59:58 &#43;0800</pubDate>
-    <author>Author</author>
-    <guid>https://nostanduptalk.github.io/thinking-first-time-attending-owners-meeting/</guid>
-    <description><![CDATA[<p>我把我的心得口述給chatGPT ，請他整理後再提問，最後帶出成立社區聯盟的想法，如下，答案我回答在音檔：</p>]]></description>
-</item>
-<item>
-    <title>[思考] 我認為，韌體工程師，應該有什麼關鍵指標</title>
-    <link>https://nostanduptalk.github.io/thinking-key-metrics-for-firmware-engineers/</link>
-    <pubDate>Sun, 18 Aug 2024 11:19:08 &#43;0800</pubDate>
-    <author>Author</author>
-    <guid>https://nostanduptalk.github.io/thinking-key-metrics-for-firmware-engineers/</guid>
-    <description><![CDATA[]]></description>
 </item>
 </channel>
 </rss>
